@@ -1,0 +1,9 @@
+# Pinned versions known to install together (checked 2026-12-19).
+# Install with:  pip install -r requirements.txt  then  pip install -e .
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
+yfinance==1.9.0
+jupyterlab==4.7.0
+ipykernel==7.4.0
