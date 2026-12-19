@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carver-systematic"
+version = "0.1.0"
+description = "Learning Robert Carver's Systematic Trading by building it"
+requires-python = ">=3.11"
+
+# Makes the src/ folder importable from anywhere (notebooks, tests) as `src`,
+# e.g. `from src.vol import daily_returns`, once you run `pip install -e .`.
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
